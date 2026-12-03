@@ -3,14 +3,14 @@
 
 Writes the funniest excuse for being late to work to /output/entry.txt.
 
-The excuse: the snooze button unionized and won three extra breaks —
-each snooze is a break the button won, so the alarm never really had
-a chance to get its owner up on time.
+The excuse: the snooze retried with exponential backoff —
+9, then 18, then 36, then 72 minutes, each retry doubling the last,
+so the alarm kept rescheduling itself further and further away.
 """
 
 import os
 
-LINE = "Sorry I'm late, my snooze button unionized and won three extra breaks."
+LINE = "Sorry I'm late, my snooze retried with exponential backoff: 9, 18, 36, 72 minutes."
 
 
 def main():
