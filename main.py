@@ -2,11 +2,15 @@
 """Late Line, Big Laugh - make.fun one-liner entry.
 
 Writes the funniest excuse for being late to work to /output/entry.txt.
+
+The excuse: the snooze button unionized and won three extra breaks —
+each snooze is a break the button won, so the alarm never really had
+a chance to get its owner up on time.
 """
 
 import os
 
-LINE = "My alarm went off at 7, my snooze button went on strike, so I respected the picket line."
+LINE = "Sorry I'm late, my snooze button unionized and won three extra breaks."
 
 
 def main():
